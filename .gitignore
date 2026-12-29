@@ -1,0 +1,38 @@
+# made on your PC
+__pycache__/
+*.pyc
+runtime/
+venv/
+.venv/
+models/
+llama/
+data/
+log.txt
+*.log
+*.lnk
+
+# songs and videos are never committed
+*.mp3
+*.mp4
+*.wav
+*.flac
+*.m4a
+*.ogg
+*.aac
+*.mid
+*.midi
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.wmv
+*.gguf
+*.onnx
+*.safetensors
+
+# private
+Channel setup/
+Just for me/
+*credits*.txt
+*credit*.txt
